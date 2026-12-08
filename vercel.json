@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/:path*",
-      "destination": "https://openai.com*"
+      "destination": "https://api.openai.com/path*"
     }
   ]
 }
